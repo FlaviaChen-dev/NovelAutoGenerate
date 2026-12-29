@@ -1,0 +1,26 @@
+[project]
+name = "novelautogenerate"
+version = "0.1.0"
+description = "小说自动生成程序：规划大纲、逐章写作、导出成稿"
+readme = "README.md"
+authors = [
+    { name = "FlaviaChen-dev", email = "hsdxyl@foxmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "customtkinter>=6.0.0",
+    "openai>=3.76.1",
+    "pydantic>=2.14.4",
+]
+
+[project.scripts]
+novelautogenerate = "novelautogenerate.cli:main"
+
+[project.optional-dependencies]
+docx = [
+    "python-docx>=1.2.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
